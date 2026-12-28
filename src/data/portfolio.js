@@ -265,9 +265,9 @@ export const projects = [
     timeframe: 'TypeScript · Niijo Tech',
     liveUrl: 'https://www.niijotech.com/',
     codeUrl: 'https://github.com/neupane-rajan/Niijo-Website',
-    screenshot: '/projects/niijo-tech-website.jpg',
+    screenshot: 'https://www.niijotech.com/og-image.jpg',
     screenshotAlt:
-      'Clean editorial layout of the Niijo Tech website featuring software services, digital solutions, and technology education',
+      'Official preview banner of Niijo Tech (niijotech.com) — IT company for software development and technology education in Nepal',
     caseStudy: {
       overview:
         'The official website project for Niijo Tech Private Limited, built to communicate the company’s work in software development, digital solutions, and bringing technology education to students.',
