@@ -269,7 +269,7 @@ p {
 .site-nav__links {
   display: flex;
   align-items: center;
-  gap: var(--space-4);
+  gap: 20px;
 }
 
 .site-nav__link {
@@ -279,6 +279,7 @@ p {
   color: var(--text);
   text-decoration: none;
   padding-block: 4px;
+  white-space: nowrap;
   transition: color var(--duration) var(--ease);
 }
 
@@ -493,11 +494,11 @@ a.project-media:hover {
 
 /* Skills section — large original-color icons only, zero text, zero borders */
 .skills-icon-row {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-  justify-content: space-between;
+  display: grid;
+  grid-template-columns: repeat(8, minmax(0, 1fr));
   gap: var(--space-5) var(--space-4);
+  align-items: center;
+  justify-items: center;
   padding-block: var(--space-3);
 }
 
@@ -511,8 +512,8 @@ a.project-media:hover {
 }
 
 .skills-icon-img {
-  width: 76px;
-  height: 76px;
+  width: 64px;
+  height: 64px;
   object-fit: contain;
   border: none;
   transition: transform var(--duration) var(--ease);
@@ -526,10 +527,156 @@ a.project-media:hover {
   filter: invert(0.92);
 }
 
+:root[data-theme='dark'] .skills-icon-img--lighten-dark {
+  filter: brightness(3.2) saturate(1.1);
+}
+
+:root[data-theme='dark'] .skills-icon-img--brighten-dark {
+  filter: brightness(1.85) contrast(1.05);
+}
+
 @media (prefers-color-scheme: dark) {
   :root:not([data-theme='light']) .skills-icon-img--invert-dark {
     filter: invert(0.92);
   }
+
+  :root:not([data-theme='light']) .skills-icon-img--lighten-dark {
+    filter: brightness(3.2) saturate(1.1);
+  }
+
+  :root:not([data-theme='light']) .skills-icon-img--brighten-dark {
+    filter: brightness(1.85) contrast(1.05);
+  }
+}
+
+/* Beyond the code teaser on home page */
+.explorations-teaser {
+  align-items: start;
+}
+
+.explorations-teaser__title-col {
+  grid-column: 1 / span 5;
+}
+
+.explorations-teaser__body-col {
+  grid-column: 7 / span 6;
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-4);
+}
+
+.explorations-teaser__message {
+  font-size: var(--text-lead);
+  line-height: 1.65;
+  letter-spacing: var(--tracking-lead);
+  color: var(--muted);
+  max-width: 52ch;
+}
+
+.explorations-content {
+  padding-top: var(--space-4);
+  border-top: none;
+}
+
+/* Explorations archive — calm hairline-ruled journal index */
+
+.beyond-list {
+  border-top: 1px solid var(--line);
+}
+
+.beyond-entry {
+  padding-block: var(--space-4);
+  border-bottom: 1px solid var(--line);
+}
+
+.beyond-row {
+  align-items: baseline;
+}
+
+.beyond-row__index {
+  grid-column: 1 / span 1;
+  font-size: 0.84375rem;
+  font-weight: 500;
+  color: var(--muted);
+  font-variant-numeric: tabular-nums lining-nums;
+}
+
+.beyond-row__title {
+  grid-column: 2 / span 3;
+}
+
+.beyond-row__desc {
+  grid-column: 5 / span 6;
+  font-size: var(--text-small);
+  line-height: var(--leading-body);
+  color: var(--muted);
+  max-width: 56ch;
+}
+
+.beyond-row__status {
+  grid-column: 11 / span 2;
+  justify-self: end;
+  font-size: 0.8125rem;
+  font-weight: 500;
+  color: var(--muted);
+  border: 1px dashed var(--line);
+  border-radius: 4px;
+  padding: 3px 9px;
+  white-space: nowrap;
+}
+
+.beyond-row__status--active {
+  border-style: solid;
+  color: var(--text);
+  background-color: var(--surface);
+}
+
+/* Compact bookshelf thumbnails inside Explorations */
+.bookshelf-grid {
+  display: grid;
+  grid-template-columns: repeat(8, minmax(0, 1fr));
+  gap: var(--space-4) var(--space-3);
+  margin-top: var(--space-4);
+  margin-bottom: var(--space-2);
+}
+
+.book-card {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.book-card__cover-frame {
+  aspect-ratio: 2 / 3;
+  width: 100%;
+  max-width: 120px;
+  overflow: hidden;
+  border-radius: 5px;
+  border: 1px solid var(--line);
+  background-color: var(--surface);
+}
+
+.book-card__cover {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.book-card__title {
+  margin-top: 2px;
+  font-family: var(--font-heading);
+  font-size: 0.875rem;
+  font-weight: 600;
+  line-height: 1.28;
+  letter-spacing: -0.015em;
+  color: var(--text);
+}
+
+.book-card__author {
+  font-size: 0.8125rem;
+  line-height: 1.35;
+  color: var(--muted);
 }
 
 /* About — 5 col story, 6 col workspace photo */
@@ -577,6 +724,38 @@ a.project-media:hover {
   color: var(--muted);
 }
 
+.about__workspace-title {
+  font-weight: 600;
+  color: var(--text);
+}
+
+/* Development environment metadata list */
+.env-list {
+  margin-top: var(--space-4);
+  border-top: 1px solid var(--line);
+}
+
+.env-list__row {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: var(--space-3);
+  padding-block: 10px;
+  border-bottom: 1px solid var(--line);
+  font-size: var(--text-small);
+}
+
+.env-list__label {
+  color: var(--muted);
+  font-weight: 500;
+}
+
+.env-list__value {
+  color: var(--text);
+  font-weight: 600;
+  text-align: right;
+}
+
 /* Experience and education — simple dated list */
 .timeline-grid {
   display: flex;
@@ -618,6 +797,15 @@ a.project-media:hover {
   font-size: var(--text-small);
   font-weight: 500;
   color: var(--muted);
+}
+
+.timeline-row__highlights {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin-top: var(--space-1);
+  padding-left: 18px;
+  list-style: disc;
 }
 
 /* Contact */
@@ -728,6 +916,10 @@ a.project-media:hover {
   display: flex;
   flex-direction: column;
   gap: var(--space-1);
+}
+
+.case-meta-item--wide {
+  grid-column: span 4;
 }
 
 .case-meta-item__label {
@@ -992,6 +1184,11 @@ a.project-media:hover {
     margin-top: var(--space-4);
   }
 
+  .explorations-teaser__title-col,
+  .explorations-teaser__body-col {
+    grid-column: 1 / -1;
+  }
+
   .contact__lead-col,
   .contact__details-col {
     grid-column: 1 / -1;
@@ -1006,40 +1203,39 @@ a.project-media:hover {
     grid-column: 1 / -1;
   }
 
+  .beyond-row__index {
+    grid-column: 1 / span 1;
+  }
+
+  .beyond-row__title {
+    grid-column: 2 / span 4;
+  }
+
+  .beyond-row__desc {
+    grid-column: 6 / span 5;
+  }
+
+  .beyond-row__status {
+    grid-column: 11 / span 2;
+  }
+
+  .bookshelf-grid {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: var(--space-4) var(--space-3);
+  }
+
   .skills-icon-row {
-    justify-content: flex-start;
-    gap: var(--space-5);
-  }
-}
-
-/* Mobile breakpoint — single column, 20px side padding */
-@media (max-width: 767px) {
-  .container {
-    padding-inline: var(--mobile-pad);
-  }
-
-  .grid-12 {
-    grid-template-columns: 1fr;
+    grid-template-columns: repeat(6, minmax(0, 1fr));
     gap: var(--space-4);
   }
 
-  .work-row__media,
-  .work-row__content,
-  .about__story-col,
-  .about__media-col,
-  .timeline-row__date,
-  .timeline-row__body,
-  .contact__lead-col,
-  .contact__details-col,
-  .case-title-col,
-  .case-meta-item,
-  .case-section-row__heading,
-  .case-section-row__content,
-  .not-found__copy,
-  .not-found__visual {
-    grid-column: 1 / -1;
+  .skills-icon-img {
+    width: 58px;
+    height: 58px;
   }
+}
 
+@media (max-width: 920px) {
   .site-nav {
     display: none;
   }
@@ -1082,6 +1278,51 @@ a.project-media:hover {
   .mobile-nav__link:hover {
     color: var(--accent);
   }
+}
+
+/* Mobile breakpoint — single column, 20px side padding */
+@media (max-width: 767px) {
+  .container {
+    padding-inline: var(--mobile-pad);
+  }
+
+  .grid-12 {
+    grid-template-columns: 1fr;
+    gap: var(--space-4);
+  }
+
+  .work-row__media,
+  .work-row__content,
+  .about__story-col,
+  .about__media-col,
+  .explorations-teaser__title-col,
+  .explorations-teaser__body-col,
+  .timeline-row__date,
+  .timeline-row__body,
+  .contact__lead-col,
+  .contact__details-col,
+  .case-title-col,
+  .case-meta-item,
+  .case-section-row__heading,
+  .case-section-row__content,
+  .not-found__copy,
+  .not-found__visual,
+  .beyond-row__index,
+  .beyond-row__title,
+  .beyond-row__desc,
+  .beyond-row__status {
+    grid-column: 1 / -1;
+  }
+
+  .beyond-row__status {
+    justify-self: start;
+  }
+
+  .bookshelf-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: var(--space-3);
+    margin-top: var(--space-4);
+  }
 
   .hero {
     padding-top: var(--space-5);
@@ -1099,13 +1340,13 @@ a.project-media:hover {
   .skills-icon-row {
     display: grid;
     grid-template-columns: repeat(4, minmax(0, 1fr));
-    gap: var(--space-4);
+    gap: var(--space-4) var(--space-3);
     justify-items: center;
   }
 
   .skills-icon-img {
-    width: 60px;
-    height: 60px;
+    width: 52px;
+    height: 52px;
   }
 
   .case-pager__item--next {

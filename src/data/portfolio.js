@@ -1,232 +1,387 @@
-// Single source of truth for portfolio content.
-// Core profile facts are sourced from info.md.
-// Showcase projects, contact links, dates, and CV below use realistic demo/mock data
-// so the portfolio renders completely — replace them with your real details anytime.
+// Single source of truth for Rajan Neupane's portfolio content.
 
 export const siteData = {
-  name: 'Rohit Neupane',
-  age: 17,
-  location: 'Lamki, Kailali, Nepal',
-  role: 'Student developer & intern at Niijo Tech Pvt. Ltd.',
+  name: 'Rajan Neupane',
+  location: 'Kailali, Nepal',
+  role: 'Developer & Lifelong Learner',
   year: 2026,
 
   hero: {
-    headline: 'Student developer building for the web.',
+    headline: 'Developer & Lifelong Learner',
     supporting:
-      "I'm Rohit Neupane, a 17-year-old student developer from Lamki, Kailali, Nepal and an intern at Niijo Tech Pvt. Ltd. I work with Python, JavaScript, and Linux, and I'm currently learning Rust.",
+      "I'm Rajan Neupane, a self-taught developer from Kailali, Nepal. I build software, explore computer science, and enjoy learning about science, mathematics, physics, and philosophy. Always curious, always learning, and always building.",
     primaryCta: 'View my work',
-    secondaryCta: 'Email me',
+    secondaryCta: 'Get in touch',
   },
 
-  cv: {
-    // Showcase demo link — replace with '/rohit-neupane-cv.pdf' inside public/
-    href: '#contact',
-    label: 'CV',
+  workSection: {
+    heading: 'Selected work',
+    note: 'Web applications, terminal utilities, and Linux tools built through independent learning and experimentation.',
   },
 
-  contact: {
-    heading: 'Get in touch',
-    invitation:
-      "I'm open to connecting with developers, mentors, and teams working on practical software and web projects.",
-    // Demo showcase contact info — replace with your real email and profiles
-    email: 'rohit.neupane.dev@example.com',
-    githubUrl: 'https://github.com/rohitneupane-dev',
-    githubLabel: 'github.com/rohitneupane-dev',
-    linkedinUrl: 'https://linkedin.com/in/rohitneupane-dev',
-    linkedinLabel: 'linkedin.com/in/rohitneupane-dev',
+  skillsSection: {
+    heading: 'Skills & tools',
+    note: 'Languages, frameworks, databases, and Linux tools I build with every day.',
+  },
+
+  explorations: {
+    heading: 'Explorations',
+    teaserHeading: 'Beyond the code',
+    teaserMessage:
+      "Software is only one part of what keeps me curious. Outside the editor, I spend time reading books, following research papers, and exploring ideas across science, mathematics, physics, and philosophy.",
+    teaserCta: 'Explore notes & bookshelf',
+    intro:
+      "My curiosity doesn't stop at software development. I'm interested in understanding ideas, exploring different disciplines, and learning how things work.",
+    subtext:
+      'A living archive for documenting what I read, study, discover, and experiment with.',
+    items: [
+      {
+        id: 'research-papers',
+        index: '01',
+        title: 'Research papers',
+        status: 'Coming soon',
+        description:
+          "A space where I'll publish my research papers later, along with summaries, notes, and reflections on papers that catch my attention.",
+      },
+      {
+        id: 'thoughts',
+        index: '02',
+        title: 'Thoughts',
+        status: 'Coming soon',
+        description:
+          'Ideas, questions, reflections, and perspectives on philosophy, knowledge, science, and how things work.',
+      },
+      {
+        id: 'experiments',
+        index: '03',
+        title: 'Experiments',
+        status: 'Coming soon',
+        description:
+          'Small experiments, programming language explorations, technical challenges, and things I build out of curiosity.',
+      },
+      {
+        id: 'bookshelf',
+        index: '04',
+        title: 'Bookshelf',
+        status: '8 books read',
+        description:
+          "Books I've read and want to revisit across philosophy, science, literature, and psychology.",
+        books: [
+          {
+            slug: 'sophies-world',
+            title: "Sophie's World",
+            author: 'Jostein Gaarder',
+            cover: 'https://covers.openlibrary.org/b/isbn/9780425152256-L.jpg',
+          },
+          {
+            slug: 'gunahon-ka-devta',
+            title: 'Gunahon Ka Devta',
+            author: 'Dharamvir Bharati',
+            cover: 'https://covers.openlibrary.org/b/isbn/9789355182449-L.jpg',
+          },
+          {
+            slug: 'how-we-learn',
+            title: 'How We Learn',
+            author: 'Stanislas Dehaene',
+            cover: 'https://covers.openlibrary.org/b/id/10128615-L.jpg',
+          },
+          {
+            slug: 'crime-and-punishment',
+            title: 'Crime and Punishment',
+            author: 'Fyodor Dostoevsky',
+            cover: 'https://covers.openlibrary.org/b/id/14831464-L.jpg',
+          },
+          {
+            slug: 'notes-from-underground',
+            title: 'Notes from Underground',
+            author: 'Fyodor Dostoevsky',
+            cover: 'https://covers.openlibrary.org/b/isbn/9780679734529-L.jpg',
+          },
+          {
+            slug: '1984',
+            title: '1984',
+            author: 'George Orwell',
+            cover: 'https://covers.openlibrary.org/b/isbn/9780451524935-L.jpg',
+          },
+          {
+            slug: 'animal-farm',
+            title: 'Animal Farm',
+            author: 'George Orwell',
+            cover: 'https://covers.openlibrary.org/b/isbn/9780451526342-L.jpg',
+          },
+          {
+            slug: 'the-silent-patient',
+            title: 'The Silent Patient',
+            author: 'Alex Michaelides',
+            cover: 'https://covers.openlibrary.org/b/isbn/9781250301697-L.jpg',
+          },
+        ],
+      },
+    ],
   },
 
   about: {
     heading: 'About',
     paragraphs: [
-      "I'm Rohit Neupane, a 17-year-old student and aspiring software developer from Lamki, Kailali, Nepal.",
-      "I'm currently studying at Nobel Academy, Bauniya, while working as an intern at Niijo Tech Pvt. Ltd.",
-      'I work with Python and web technologies, use Linux as my primary operating system, and am currently learning Rust. I enjoy experimenting with AI-assisted coding workflows while building strong fundamentals through independent practice.',
+      "I'm Rajan Neupane, a self-taught developer who enjoys building software and understanding how things work.",
+      "My programming journey wasn't always straightforward. During my first year and a half, I spent too much time following tutorials and jumping between courses without building much independently.",
+      'Things changed when I started creating my own projects. I began with small scripts, gradually moved towards applications, and learned by experimenting and solving problems.',
+      'Today, I work on independent software projects, teach Python to students, and contribute to Niijo Tech, a technology company focused on software development and digital education.',
+      "Beyond programming, I'm interested in science, mathematics, physics, and philosophy. I enjoy learning different programming languages, exploring new concepts, asking questions, and connecting ideas across disciplines.",
     ],
-    philosophy: 'Learn continuously. Build practically. Understand deeply.',
+    philosophy:
+      'I believe the best way to learn is to stay curious, question what you know, and keep building.',
+    workspaceHeading: 'My workspace',
+    workspaceCaption: 'My daily development environment.',
     photo: '/images/about-workspace.jpg',
-    photoAlt: 'Minimal daylight Linux developer workspace with laptop, terminal editor, and notebook',
+    photoAlt:
+      'Minimal daylight Linux developer workspace with laptop, terminal editor, and notebook',
+    environment: [
+      { label: 'Operating system', value: 'Arch Linux x86_64' },
+      { label: 'Window manager', value: 'Hyprland' },
+      { label: 'Shell', value: 'Zsh' },
+      { label: 'Editor', value: 'Neovim' },
+    ],
   },
 
-  // Icon-only Skills section — rendered using official multi-color brand SVGs (no visible text, no borders)
-  skillsSection: {
-    heading: 'Skills',
-    note: 'Core languages, web technologies, and tools I work with and learn every day.',
+  contact: {
+    heading: 'Get in touch',
+    invitation:
+      "I'm always happy to connect with developers, learners, researchers, and curious minds. Whether it's software development, Python, Linux, science, mathematics, or an interesting idea, feel free to reach out.",
+    email: 'rajanneupane@gmail.com',
+    githubUrl: 'https://github.com/neupane-rajan',
+    githubLabel: 'github.com/neupane-rajan',
+    linkedinUrl: 'https://linkedin.com/in/rajan00',
+    linkedinLabel: 'linkedin.com/in/rajan00',
+    xUrl: 'https://x.com/neupanehere',
+    xLabel: '@neupanehere',
   },
-
-  experienceAndEducation: [
-    {
-      id: 'niijo-tech',
-      type: 'Experience',
-      dateRange: '2026 – Present',
-      role: 'Intern',
-      organization: 'Niijo Tech Pvt. Ltd.',
-      location: 'Nepal',
-      status: 'Currently working',
-      description:
-        'Gaining practical exposure to real-world technology environments, improving development skills, and learning software development workflows through hands-on experience.',
-    },
-    {
-      id: 'nobel-academy',
-      type: 'Education',
-      dateRange: '2024 – Present',
-      role: 'Student',
-      organization: 'Nobel Academy',
-      location: 'Bauniya, Kailali, Nepal',
-      status: 'Currently studying',
-      description:
-        'Pursuing formal studies while independently developing programming and technical knowledge.',
-    },
-  ],
 };
 
-// Demo showcase projects tailored to Rohit's actual skills (Rust learning, JS/HTML/CSS, Python, Linux).
-// Replace with your real shipped projects, links, and screenshots anytime.
 export const projects = [
   {
-    slug: 'syspulse-cli',
+    slug: 'clokd',
     index: '01',
-    isDemo: true,
-    title: 'SysPulse CLI',
+    title: 'Clokd',
     summary:
-      'A lightweight Linux terminal system monitor built while learning Rust to inspect CPU, memory, and disk activity with minimal overhead.',
+      'A lightweight terminal clock for Linux, designed to be minimal, aesthetically pleasing, and resource-efficient.',
     problem:
-      'Heavy graphical monitors slow down older laptops and feel clumsy during terminal-first Linux workflows.',
-    role: 'Solo developer — architecture, CLI UI, and Linux /proc parser',
-    tools: ['Rust', 'Linux CLI', 'Cargo', 'TUI'],
+      'Keeping time visible inside a terminal-first tiling window manager setup without running a heavy graphical clock widget.',
+    role: 'Creator & Maintainer',
+    tools: ['C', 'Linux Terminal'],
     result:
-      'Starts in under 20 ms, uses under 6 MB of RAM, and presents live CPU, memory, and process metrics in one clean screen.',
-    timeframe: 'Demo showcase · 2026',
-    liveUrl: 'https://github.com/rohitneupane-dev/syspulse-cli',
-    codeUrl: 'https://github.com/rohitneupane-dev/syspulse-cli',
-    screenshot: '/projects/syspulse-cli.jpg',
+      'A clean, minimal, resource-efficient clock built specifically for daily Linux terminal workflows.',
+    timeframe: 'C · Linux · Open Source',
+    liveUrl: null,
+    codeUrl: 'https://github.com/neupane-rajan/clokd',
+    screenshot: '/projects/clokd.jpg',
     screenshotAlt:
-      'SysPulse CLI running inside a minimal dark Linux terminal showing CPU core bars, memory usage, disk I/O, and active processes',
+      'Clokd minimal terminal clock running inside a dark Linux terminal showing crisp time and date readout',
     caseStudy: {
       overview:
-        'SysPulse CLI is a terminal-based system monitor created as a hands-on project to learn Rust ownership, file I/O, and safe parsing on Linux without relying on heavy runtime dependencies.',
+        'Clokd is a lightweight terminal clock written in C for Linux users who want a calm, minimal, and low-overhead timepiece right inside their terminal workflow.',
       problem:
-        'When coding exclusively inside the terminal on Linux, switching out to a graphical system monitor breaks focus and consumes extra memory. Existing CLI tools are powerful, but often cluttered with flags and dense output when you just want a calm glance at core usage.',
+        'In a keyboard-driven Linux environment like Hyprland, launching bulky desktop widgets breaks visual simplicity and consumes unnecessary resources.',
       constraints: [
-        'Keep memory footprint minimal by reading directly from Linux /proc files.',
-        'Avoid external bloated GUI toolkits and keep the binary single-file and portable.',
-        'Maintain clear, legible layout in standard 80-column and wide terminal windows.',
+        'Written in C for low memory usage and fast startup.',
+        'Designed to stay visually calm and legible across different terminal sizes.',
+        'Keep dependencies minimal for easy compilation on Linux.',
       ],
       process: [
-        'Read Linux /proc/stat, /proc/meminfo, and /proc/diskstats formats to calculate rolling CPU and memory deltas.',
-        'Structured small, testable Rust modules for metric sampling, formatting, and terminal rendering.',
-        'Built a keyboard-driven refresh loop with configurable polling intervals and clean exit handling.',
-        'Refined color contrast and spacing so critical resource spikes stand out quietly.',
+        'Designed the minimal clock typography and centering layout inside the terminal.',
+        'Implemented clean time retrieval, display rendering, and efficient refresh timing in C.',
+        'Refined spacing and readability so it feels at home inside minimalist setups.',
       ],
       keyDecisions: [
-        'Chose pure Rust sampling over shelling out to top or ps so updates stay fast and predictable.',
-        'Separated data collection from display formatting to make future JSON export straightforward.',
-        'Kept visual chrome restrained with calm bar characters instead of noisy multi-color widgets.',
+        'Chose C instead of higher-level runtimes to keep the binary lightweight and resource-efficient.',
+        'Focused strictly on aesthetic simplicity rather than crowding the screen with extra widgets.',
       ],
       result:
-        'Produced a responsive terminal utility that launches in under 20 ms, idles under 6 MB RAM, and helped solidify core Rust concepts like Result error handling, structs, and iterators.',
+        'Published as an open-source Linux terminal utility focused on minimalism, visual clarity, and efficiency.',
       improvements: [
-        'Add cross-distro battery and thermal sensor readings via /sys/class.',
-        'Include an optional mouse-free process search and filter bar.',
-        'Publish prebuilt Linux binary releases with automated tests.',
+        'Add optional formatting flags for 12/24-hour display and date visibility.',
+        'Expand color theming support to blend with custom terminal palettes.',
       ],
     },
   },
   {
-    slug: 'studyflow-notes',
+    slug: 'cli-task-manager',
     index: '02',
-    isDemo: true,
-    title: 'StudyFlow Notes',
+    title: 'CLI Task Manager',
     summary:
-      'A calm, offline-first web app built with HTML, CSS, and JavaScript for organizing class notes, code snippets, and revision checklists.',
+      'A lightweight terminal-based task manager for creating, tracking, and organising to-dos directly from the command line.',
     problem:
-      'Switching between scattered text files and ad-heavy note tools made daily revision slower and harder to keep organized.',
-    role: 'Designer & frontend developer — layout, state, and local storage',
-    tools: ['HTML', 'CSS', 'JavaScript', 'LocalStorage'],
+      'Switching to heavy web-based to-do apps interrupts focus when most coding and planning happens inside the terminal.',
+    role: 'Creator & Maintainer',
+    tools: ['Python', 'CLI'],
     result:
-      'Instant keyboard navigation, zero page reloads, and complete offline note persistence in the browser with no backend required.',
-    timeframe: 'Demo showcase · 2026',
-    liveUrl: 'https://studyflow-notes.example.com',
-    codeUrl: 'https://github.com/rohitneupane-dev/studyflow-notes',
-    screenshot: '/projects/studyflow-notes.jpg',
+      'Streamlines creating, tracking, and organising daily to-dos directly from the command line.',
+    timeframe: 'Python · Open Source',
+    liveUrl: null,
+    codeUrl: 'https://github.com/neupane-rajan/CLI-Task-Manager',
+    screenshot:
+      'https://raw.githubusercontent.com/neupane-rajan/CLI-Task-Manager/main/image/project.png',
     screenshotAlt:
-      'StudyFlow Notes web application showing subject folders on the left and clean markdown study notes with a checklist on the right',
+      'CLI Task Manager running in a dark terminal displaying a structured table of developer tasks with status checkboxes',
     caseStudy: {
       overview:
-        'StudyFlow Notes is a distraction-free browser workspace built for students who want structured subject folders, readable markdown-style notes, and checklists that work instantly even without an internet connection.',
+        'CLI Task Manager is a lightweight Python utility built to create, track, and organise to-dos directly from the terminal without distracting browser tabs.',
       problem:
-        'Many cloud note apps require accounts, sync delays, or heavy interfaces just to jot down lecture summaries and revision tasks. Plain text files work offline, but lose clean hierarchy and quick scanning.',
+        'GUI task managers often feel slow and over-engineered for developers who live in the shell and simply want fast, reliable tracking for everyday tasks.',
       constraints: [
-        'Build with vanilla HTML, CSS, and JavaScript to strengthen core web fundamentals.',
-        'Ensure everything loads quickly on modest hardware and works reliably offline.',
-        'Keep reading width constrained for comfortable long-form study sessions.',
+        'Keep the interface lightweight and intuitive from the command line.',
+        'Focus on clear task states so pending and completed items stay easy to scan.',
+        'Write clean Python code that is straightforward to extend and learn from.',
       ],
       process: [
-        'Mapped out the core workflow: folder sidebar, focused note editor, live preview, and quick revision checklist.',
-        'Implemented deterministic state updates backed by browser localStorage with JSON export/import.',
-        'Added keyboard shortcuts for creating notes, switching folders, and toggling edit/read mode.',
-        'Polished typography, line height, and responsive layout down to narrow mobile viewports.',
+        'Defined the core actions: creating tasks, listing and tracking progress, and organising to-dos.',
+        'Built clear terminal formatting so tasks remain readable in quick sessions.',
+        'Iterated on workflow simplicity to reduce friction during everyday use.',
       ],
       keyDecisions: [
-        'Skipped heavy frontend frameworks to master DOM state management and accessibility directly.',
-        'Used clean editorial spacing and neutral surfaces so study content stays the visual focus.',
-        'Added one-click markdown export so notes are never locked inside the browser.',
+        'Built in Python for rapid iteration, readability, and practical CLI scripting.',
+        'Kept command usage minimal so tasks can be captured in seconds.',
       ],
       result:
-        'Delivered a snappy, clutter-free study app that opens immediately, persists notes locally across sessions, and demonstrates clean semantic HTML and modern CSS layout patterns.',
+        'Delivered a practical open-source terminal task manager supporting focused, keyboard-first task organisation.',
       improvements: [
-        'Add instant fuzzy search across titles, headings, and tags.',
-        'Support optional IndexedDB storage for larger note collections.',
-        'Implement a print stylesheet for exporting clean revision sheets as PDF.',
+        'Add optional filtering by status, tag, or due date.',
+        'Support clean export formats for backup or sharing.',
       ],
     },
   },
   {
-    slug: 'pytidy-scripts',
+    slug: 'niijo-tech-website',
     index: '03',
-    isDemo: true,
-    title: 'PyTidy Scripts',
+    title: 'Niijo Tech Website',
     summary:
-      'A practical suite of Python command-line utilities for sorting downloads, batch-renaming files, and keeping a Linux workspace organized.',
+      'A website for Niijo Tech, showcasing its software development services, digital solutions, and technology education initiatives.',
     problem:
-      'Downloads and project folders quickly filled up with screenshots, PDFs, and duplicate scripts that took time to sort manually.',
-    role: 'Solo developer — script design, dry-run safety, and CLI docs',
-    tools: ['Python', 'pathlib', 'argparse', 'Linux'],
+      'Presenting Niijo Tech’s software services, digital solutions, and educational mission clearly on the web.',
+    role: 'Web Developer',
+    tools: ['TypeScript', 'Web Development'],
     result:
-      'Automates weekly folder cleanup in seconds with preview-first dry runs that prevent accidental overwrites or deleted files.',
-    timeframe: 'Demo showcase · 2025',
-    liveUrl: 'https://github.com/rohitneupane-dev/pytidy-scripts',
-    codeUrl: 'https://github.com/rohitneupane-dev/pytidy-scripts',
-    screenshot: '/projects/pytidy-scripts.jpg',
+      'Establishes an online presence for Niijo Tech highlighting products, digital solutions, and technology education.',
+    timeframe: 'TypeScript · Niijo Tech',
+    liveUrl: 'https://www.niijotech.com/',
+    codeUrl: 'https://github.com/neupane-rajan/Niijo-Website',
+    screenshot: '/projects/niijo-tech-website.jpg',
     screenshotAlt:
-      'Code editor displaying a clean Python script beside a terminal running pytidy --dry-run showing organized folder output with checkmarks',
+      'Clean editorial layout of the Niijo Tech website featuring software services, digital solutions, and technology education',
     caseStudy: {
       overview:
-        'PyTidy Scripts is a small, dependable collection of Python automation tools written using the standard library to handle repetitive file management tasks on Linux safely and predictably.',
+        'The official website project for Niijo Tech Private Limited, built to communicate the company’s work in software development, digital solutions, and bringing technology education to students.',
       problem:
-        'Manually renaming batches of screenshots, grouping PDFs, and tidying temporary files breaks development momentum. Quick one-off shell scripts are easy to get wrong and risk overwriting files.',
+        'A growing technology company needs a clear, trustworthy web presence that explains what it builds and why its mission matters to both clients and learners.',
       constraints: [
-        'Use only Python standard library modules (pathlib, shutil, argparse) for zero setup friction.',
-        'Default to safe preview mode (--dry-run) before touching any file on disk.',
-        'Handle duplicate filenames and hidden dotfiles gracefully.',
+        'Balance software development services with the company’s educational focus.',
+        'Maintain type safety and maintainable structure using TypeScript.',
+        'Keep the layout clear, responsive, and approachable across devices.',
       ],
       process: [
-        'Cataloged the three most frequent cleanup chores: extension sorting, date-based renaming, and empty-folder pruning.',
-        'Built reusable helper functions for conflict-free target paths and structured terminal summaries.',
-        'Tested edge cases against nested directories, spaces in filenames, and read-only permissions.',
-        'Documented clear CLI flags and cron usage examples inside a concise README.',
+        'Structured sections around Niijo Tech’s core pillars: software development, digital solutions, and technology education.',
+        'Implemented the frontend codebase using TypeScript for predictable, maintainable components.',
+        'Refined copy hierarchy and navigation so visitors can reach key information quickly.',
       ],
       keyDecisions: [
-        'Required explicit --apply flag before moving files so accidental runs stay harmless.',
-        'Structured summaries cleanly with per-category counts instead of dumping noisy line-by-line logs.',
-        'Relied on pathlib instead of string concatenation for reliable, readable path handling.',
+        'Adopted TypeScript to catch errors early and keep the codebase scalable as Niijo Tech grows.',
+        'Prioritised straightforward communication over heavy decorative effects.',
       ],
       result:
-        'Turned tedious weekly cleanup into a single safe command and built confidence writing clean, modular Python CLI tooling with zero external dependencies.',
+        'Created the foundational web repository supporting Niijo Tech’s presence and ongoing digital initiatives.',
       improvements: [
-        'Add a TOML config file for custom folder rules per user.',
-        'Support undo logs so applied batches can be reverted with one command.',
-        'Package with pyproject.toml for easy installation via pipx.',
+        'Expand case studies for completed client and internal products.',
+        'Add dedicated resources and announcements for student education programs.',
+      ],
+    },
+  },
+  {
+    slug: 'cosmic-terminal-theme-pack',
+    index: '04',
+    title: 'Cosmic Terminal Theme Pack',
+    summary:
+      'A collection of space and nature-inspired themes for Kitty terminal and Fish shell, including Nebula, Solar, Forest, Ocean, and Midnight.',
+    problem:
+      'Finding cohesive, matching color themes that look balanced across both the Kitty terminal emulator and Fish shell.',
+    role: 'Creator & Designer',
+    tools: ['Shell', 'Kitty', 'Fish'],
+    result:
+      'Provides five curated themes — Nebula, Solar, Forest, Ocean, and Midnight — ready to switch across Kitty and Fish.',
+    timeframe: 'Shell · Open Source',
+    liveUrl: null,
+    codeUrl: 'https://github.com/neupane-rajan/cosmic-terminal-theme-pack',
+    screenshot: '/projects/cosmic-terminal-theme-pack.jpg',
+    screenshotAlt:
+      'Five cohesive terminal color theme previews labeled Nebula, Solar, Forest, Ocean, and Midnight for Kitty and Fish',
+    caseStudy: {
+      overview:
+        'Cosmic Terminal Theme Pack brings together five cohesive palettes inspired by space and nature — Nebula, Solar, Forest, Ocean, and Midnight — tailored for Kitty terminal and Fish shell.',
+      problem:
+        'Mixing unrelated terminal and shell palettes often creates harsh contrast, inconsistent prompt colors, and visual fatigue during long coding sessions.',
+      constraints: [
+        'Ensure comfortable readability across both foreground text and syntax accents.',
+        'Keep theme definitions cleanly structured for both Kitty and Fish configurations.',
+        'Offer distinct moods covering both space-inspired and nature-inspired tones.',
+      ],
+      process: [
+        'Curated five distinct palettes: Nebula, Solar, Forest, Ocean, and Midnight.',
+        'Mapped each palette consistently across terminal backgrounds, text, and shell prompt highlights.',
+        'Organised configuration files so users can apply and switch themes easily.',
+      ],
+      keyDecisions: [
+        'Bundled matching Kitty and Fish configurations together rather than shipping isolated snippets.',
+        'Focused on balanced contrast suited for everyday Linux coding environments.',
+      ],
+      result:
+        'Released a clean open-source theme pack that gives Linux terminal users five coordinated, ready-to-use visual environments.',
+      improvements: [
+        'Add theme ports for Neovim and Hyprland borders for full desktop consistency.',
+        'Include an interactive preview/installer helper script.',
+      ],
+    },
+  },
+  {
+    slug: 'system-management-scripts',
+    index: '05',
+    title: 'System Management Scripts',
+    summary:
+      'A collection of Linux system maintenance scripts for automated package management, system cleanup, and routine maintenance.',
+    problem:
+      'Routine Arch Linux maintenance — updates, cleanup, and housekeeping — involves repetitive manual commands that are easy to forget or lose track of.',
+    role: 'Creator & Maintainer',
+    tools: ['Bash', 'Python', 'Linux'],
+    result:
+      'Centralises package management, system cleanup, and automation with readable visual feedback and structured logs.',
+    timeframe: 'Bash & Python · Open Source',
+    liveUrl: null,
+    codeUrl: 'https://github.com/neupane-rajan/System-Management-Scripts',
+    screenshot: '/projects/system-management-scripts.jpg',
+    screenshotAlt:
+      'Split terminal view showing a Linux maintenance script with timestamped OK status logs, cache checks, and cleanup summary',
+    caseStudy: {
+      overview:
+        'System Management Scripts is an open-source collection of Bash and Python scripts built to automate Linux package management, cleanup tasks, and routine system maintenance with clear visual feedback and logging.',
+      problem:
+        'Maintaining a rolling-release Linux setup manually requires running multiple separate commands with little unified feedback or history of what changed.',
+      constraints: [
+        'Combine Bash shell ergonomics with Python scripting where structured logic helps.',
+        'Provide clear visual feedback so actions are transparent while running.',
+        'Record execution logs for easy review and troubleshooting.',
+      ],
+      process: [
+        'Grouped recurring tasks across package management, system cleanup, and general automation.',
+        'Added readable terminal output to show step-by-step progress clearly.',
+        'Integrated logging so completed maintenance runs remain traceable.',
+      ],
+      keyDecisions: [
+        'Used both Bash and Python to match each task to the most readable and practical tool.',
+        'Prioritised clear visual feedback and logging over silent background execution.',
+      ],
+      result:
+        'Created a practical toolkit that simplifies routine Linux maintenance while keeping operations visible and logged.',
+      improvements: [
+        'Add dry-run preview options across all cleanup routines.',
+        'Support simple configuration files for user-specific directories and retention rules.',
       ],
     },
   },

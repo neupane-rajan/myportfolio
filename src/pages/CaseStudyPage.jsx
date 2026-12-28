@@ -79,21 +79,17 @@ export function CaseStudyPage() {
           </div>
 
           <div className="grid-12 case-meta-strip">
-            <div className="case-meta-item">
-              <span className="case-meta-item__label">Role</span>
-              <span className="case-meta-item__value">{project.role}</span>
-            </div>
-            <div className="case-meta-item">
+            <div className="case-meta-item case-meta-item--wide">
               <span className="case-meta-item__label">Tools</span>
               <span className="case-meta-item__value">
                 {project.tools.join(', ')}
               </span>
             </div>
-            <div className="case-meta-item">
+            <div className="case-meta-item case-meta-item--wide">
               <span className="case-meta-item__label">Timeframe</span>
               <span className="case-meta-item__value">{project.timeframe}</span>
             </div>
-            <div className="case-meta-item">
+            <div className="case-meta-item case-meta-item--wide">
               <span className="case-meta-item__label">Links</span>
               <div className="work-links" style={{ marginTop: 0 }}>
                 {project.liveUrl ? (
@@ -103,7 +99,7 @@ export function CaseStudyPage() {
                     target="_blank"
                     rel="noreferrer"
                   >
-                    Live demo
+                    Live site
                   </a>
                 ) : null}
                 {project.codeUrl ? (

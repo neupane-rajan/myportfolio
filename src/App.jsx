@@ -5,6 +5,7 @@ import { Header } from './components/Header';
 import { Footer } from './components/Footer';
 import { HomePage } from './pages/HomePage';
 import { CaseStudyPage } from './pages/CaseStudyPage';
+import { ExplorationsPage } from './pages/ExplorationsPage';
 import { NotFoundPage } from './pages/NotFoundPage';
 
 function ScrollToHash() {
@@ -38,6 +39,7 @@ export function App() {
         <Routes>
           <Route path="/" element={<HomePage />} />
           <Route path="/work/:slug" element={<CaseStudyPage />} />
+          <Route path="/explorations" element={<ExplorationsPage />} />
           <Route path="*" element={<NotFoundPage />} />
         </Routes>
       </main>

@@ -5,7 +5,7 @@ export function Footer() {
     <footer className="site-footer">
       <div className="container site-footer__inner">
         <span>
-          {siteData.name} — {siteData.year}
+          © {siteData.year} {siteData.name}
         </span>
         <span>{siteData.location}</span>
       </div>

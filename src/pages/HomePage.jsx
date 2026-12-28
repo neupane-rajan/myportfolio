@@ -10,7 +10,7 @@ export function HomePage() {
   const [copyMessage, setCopyMessage] = useState('');
 
   useEffect(() => {
-    document.title = `${siteData.name} — Student Developer`;
+    document.title = `${siteData.name} — Developer & Lifelong Learner`;
   }, []);
 
   const handleCopyEmail = async () => {
@@ -56,12 +56,9 @@ export function HomePage() {
         <div className="container">
           <div className="section__header">
             <h2 id="work-heading" className="section-title">
-              Selected work
+              {siteData.workSection.heading}
             </h2>
-            <p className="section__note">
-              Showcase case studies built around web fundamentals, Linux tooling,
-              Python automation, and Rust learning projects.
-            </p>
+            <p className="section__note">{siteData.workSection.note}</p>
           </div>
 
           <div className="work-list">
@@ -88,16 +85,10 @@ export function HomePage() {
 
                   <dl className="work-meta">
                     <div className="work-meta__row">
-                      <dt className="work-meta__label">Problem</dt>
-                      <dd className="work-meta__value">{project.problem}</dd>
-                    </div>
-                    <div className="work-meta__row">
-                      <dt className="work-meta__label">Role</dt>
-                      <dd className="work-meta__value">{project.role}</dd>
-                    </div>
-                    <div className="work-meta__row">
-                      <dt className="work-meta__label">Result</dt>
-                      <dd className="work-meta__value">{project.result}</dd>
+                      <dt className="work-meta__label">Stack</dt>
+                      <dd className="work-meta__value">
+                        {project.tools.join(', ')}
+                      </dd>
                     </div>
                   </dl>
 
@@ -114,7 +105,7 @@ export function HomePage() {
                         target="_blank"
                         rel="noreferrer"
                       >
-                        Live demo
+                        Live site
                       </a>
                     ) : null}
 
@@ -137,6 +128,28 @@ export function HomePage() {
       </section>
 
       <SkillsSection />
+
+      <section id="explorations" className="section" aria-labelledby="explorations-teaser-heading">
+        <div className="container grid-12 explorations-teaser">
+          <div className="explorations-teaser__title-col">
+            <h2 id="explorations-teaser-heading" className="section-title">
+              {siteData.explorations.teaserHeading}
+            </h2>
+          </div>
+
+          <div className="explorations-teaser__body-col">
+            <p className="explorations-teaser__message">
+              {siteData.explorations.teaserMessage}
+            </p>
+            <div>
+              <Link to="/explorations" className="text-link">
+                {siteData.explorations.teaserCta}
+                <ArrowRightIcon />
+              </Link>
+            </div>
+          </div>
+        </div>
+      </section>
 
       <section id="about" className="section" aria-labelledby="about-heading">
         <div className="container">
@@ -169,43 +182,24 @@ export function HomePage() {
                     loading="lazy"
                   />
                   <figcaption className="about__photo-caption">
-                    Daily workspace — Linux terminal, code editor, and notebook.
+                    <strong className="about__workspace-title">
+                      {siteData.about.workspaceHeading}
+                    </strong>{' '}
+                    — {siteData.about.workspaceCaption}
                   </figcaption>
                 </figure>
               ) : null}
+
+              <dl className="env-list" aria-label="Development environment">
+                {siteData.about.environment.map((item) => (
+                  <div key={item.label} className="env-list__row">
+                    <dt className="env-list__label">{item.label}</dt>
+                    <dd className="env-list__value">{item.value}</dd>
+                  </div>
+                ))}
+              </dl>
             </div>
           </div>
-        </div>
-      </section>
-
-      <section
-        id="experience"
-        className="section"
-        aria-labelledby="experience-heading"
-      >
-        <div className="container">
-          <div className="section__header">
-            <h2 id="experience-heading" className="section-title">
-              Experience and education
-            </h2>
-          </div>
-
-          <ol className="timeline-grid">
-            {siteData.experienceAndEducation.map((entry) => (
-              <li key={entry.id} className="grid-12 timeline-row">
-                <div className="timeline-row__date">{entry.dateRange}</div>
-                <div className="timeline-row__body">
-                  <h3 className="heading-3">
-                    {entry.role} — {entry.organization}
-                  </h3>
-                  <p className="timeline-row__meta">
-                    {entry.type} · {entry.location} · {entry.status}
-                  </p>
-                  <p className="body-text">{entry.description}</p>
-                </div>
-              </li>
-            ))}
-          </ol>
         </div>
       </section>
 
@@ -271,6 +265,19 @@ export function HomePage() {
                   rel="noreferrer"
                 >
                   {siteData.contact.linkedinLabel}
+                  <ArrowRightIcon />
+                </a>
+              </div>
+
+              <div className="contact-link-row">
+                <span className="contact-link-row__label">X</span>
+                <a
+                  href={siteData.contact.xUrl}
+                  className="text-link"
+                  target="_blank"
+                  rel="noreferrer"
+                >
+                  {siteData.contact.xLabel}
                   <ArrowRightIcon />
                 </a>
               </div>

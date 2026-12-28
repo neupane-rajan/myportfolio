@@ -9,6 +9,8 @@ export function ProjectMedia({ project, linked = false }) {
       height="720"
       className="project-media__img"
       loading={project.index === '01' ? 'eager' : 'lazy'}
+      decoding="async"
+      referrerPolicy="no-referrer"
     />
   ) : (
     <div className="project-media__placeholder">
